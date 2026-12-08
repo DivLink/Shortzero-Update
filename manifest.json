@@ -1,12 +1,12 @@
 {
-  "id": "eb4a55c8-7ba0-46b3-b3c2-77070116873b",
-  "createdAt": "2026-12-07T14:38:11.586Z",
+  "id": "78404559-1778-4049-82a3-a8734311a174",
+  "createdAt": "2026-12-08T04:45:22.063Z",
   "runtimeVersion": "1.0.0",
   "launchAsset": {
-    "hash": "_gGAgloMXoeZ2_n9APF-FtYbKu3127ZGygRm7ocnd5E",
-    "key": "index-8abf11638445b3f1dfd167e9df3dad9a",
+    "hash": "m3EVKE4NiIvePQGlAoMI5lKtpO6Pg0W5ARCdA9rONW4",
+    "key": "index-daed547c2138c598c09fd6849dadbe99",
     "contentType": "application/javascript",
-    "url": "https://github.com/DivLink/Shortzero-Update/releases/download/v1.0.0/index-8abf11638445b3f1dfd167e9df3dad9a.hbc"
+    "url": "https://github.com/DivLink/Shortzero-Update/releases/download/v1.0.0/index-daed547c2138c598c09fd6849dadbe99.hbc"
   },
   "assets": [
     {
@@ -428,6 +428,13 @@
       "fileExtension": ".png",
       "contentType": "image/png",
       "url": "https://github.com/DivLink/Shortzero-Update/releases/download/v1.0.0/5ea8772e6b11812efd860fdbdf79112e.png"
+    },
+    {
+      "hash": "Lcdiackiatm6pX08aJ5JvoQSPOgxaOthnYezHLRMLcA",
+      "key": "246b5761726b9b94edd04c7f14d467c3",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://github.com/DivLink/Shortzero-Update/releases/download/v1.0.0/246b5761726b9b94edd04c7f14d467c3.png"
     }
   ],
   "metadata": {},
