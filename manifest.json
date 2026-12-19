@@ -1,12 +1,12 @@
 {
-  "id": "64220e2e-1b01-4cda-91ee-bbc99ea0a03c",
-  "createdAt": "2026-12-19T08:09:44.058Z",
+  "id": "6ad4fd1a-fc89-4bc0-bbad-3d387ac3090b",
+  "createdAt": "2026-12-19T09:18:16.244Z",
   "runtimeVersion": "1.1.0",
   "launchAsset": {
-    "hash": "zU9IsekeB2wno27XtrDPTpnlOLH506J-gQD2_Bm-jmI",
-    "key": "index-2384562c435a1662bb5cb0a3e93599b2",
+    "hash": "UHpuyNgdyzO7fWs-poboKRN9qGyx_SiRVR0FOJvL1zw",
+    "key": "index-63a70fc10ece99c683b675758e12070c",
     "contentType": "application/javascript",
-    "url": "https://github.com/DivLink/Shortzero-Update/releases/download/v1.0.0/index-2384562c435a1662bb5cb0a3e93599b2.hbc"
+    "url": "https://github.com/DivLink/Shortzero-Update/releases/download/v1.0.0/index-63a70fc10ece99c683b675758e12070c.hbc"
   },
   "assets": [
     {
